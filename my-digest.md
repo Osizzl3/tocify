@@ -31,77 +31,80 @@ Mood disorder research, specifically on Bipolar Disorder. Research surrounds sle
 <!-- Papers are sorted into these, in this order of priority. Keywords help the right
      papers reach the AI. Minimum score: higher means fewer, stricter picks. -->
 
-### Bipolar Sleep and Circadian Rhythm
+### Bipolar Sleep Circadian Research
 
-Papers on sleep disturbances, insomnia, hypersomnia, and circadian disruption in bipolar disorder, including actigraphy, polysomnography, and links to mood episodes, cognition, and functioning.
+Papers on sleep disturbances, insomnia, circadian disruption, and objective sleep measures in bipolar disorder and their links to mood, cognition, and functioning.
 
-Keywords: sleep, insomnia, circadian, actigraph*, polysomnograph*, sleep disturbance, sleep quality, PSQI, Pittsburgh Sleep Quality Index, hypersomnia, chronotype, social rhythm, melatonin, REM
+Keywords: bipolar disorder, BD, sleep disturbance, insomnia, circadian rhythm, sleep quality, PSQI, actigraphy, polysomnography, sleep duration, chronotype, hypersomnia, sleep architecture, circadian disruption
 Minimum score: 0.6
 Maximum items: 15
 
-### Bipolar Cognition and Executive Function
+### Bipolar Cognition and Suicidality
 
-Papers on cognitive dysfunction in bipolar disorder, including inhibition, executive functioning, working memory, attention, processing speed, and verbal learning across mood states.
+Studies of cognitive dysfunction in bipolar disorder, including executive functioning, inhibition, and cognitive control, and research on suicidality, suicidal ideation, and suicide attempts.
 
-Keywords: cognition, cognitive dysfunction, neuropsycholog*, executive function*, inhibition, response inhibition, working memory, attention, processing speed, verbal learning, Stroop, Trail Making Test, WCST, Wisconsin Card Sorting Test
+Keywords: bipolar disorder, cognitive dysfunction, executive function, executive functioning, inhibition, response inhibition, cognitive control, working memory, processing speed, neurocognition, suicid, suicidal ideation, suicide attempt, impulsivity
 Minimum score: 0.6
 Maximum items: 15
 
-### Bipolar Suicidality and Neuroimaging
+### Bipolar Neuroimaging Cortical Thickness
 
-Papers on suicidality in bipolar disorder and on structural and functional brain measures, including cortical thickness, gray and white matter, MRI/fMRI, and networks linked to suicide risk, cognition, and mood.
+Neuroimaging studies of structural and functional brain measures in bipolar disorder, including cortical thickness, gray and white matter, and functional connectivity.
 
-Keywords: suicid*, suicidal ideation, suicide attempt, cortical thickness, MRI, fMRI, magnetic resonance imaging, functional magnetic resonance imaging, neuroimaging, gray matter, white matter, brain structure, default mode network, prefrontal, amygdala
+Keywords: bipolar disorder, cortical thickness, structural MRI, functional MRI, fMRI, sMRI, gray matter, white matter, cortical surface area, brain structure, functional connectivity, resting-state, neuroimaging, amygdala, hippocampus
 Minimum score: 0.6
 Maximum items: 15
 
 ### Adjacent Mood Disorder Research
 
-Broader adjacent work on major depressive disorder, schizoaffective disorder, bipolar spectrum and transdiagnostic mood mechanisms relevant to sleep, cognition, suicidality, and neuroimaging when bipolar-specific evidence is limited.
+Broader mood disorder work that informs bipolar research, including major depressive disorder, mania, treatment response, and biomarkers when bipolar-specific findings are not the primary focus.
 
-Keywords: major depressive disorder, MDD, depression, mood disorder, schizoaffective, transdiagnostic, mania, hypomania, mood episode, euthymia, remitted, affective disorder, bipolar spectrum
+Keywords: major depressive disorder, MDD, mood disorder, depression, mania, hypomania, schizoaffective, affective disorder, mood stabilizer, lithium, treatment response, biomarker, genetic, longitudinal
 Minimum score: 0.65
 Maximum items: 15
 
 ## Keywords
 
 <!-- Extra words and phrases that mark a paper as worth a look. -->
-- bipolar disorder
-- BD
-- bipolar I
-- bipolar II
+- bipolar I disorder
+- bipolar II disorder
 - BD-I
 - BD-II
-- euthymic
-- manic episode
-- depressive episode
+- euthymia
 - mood episode
-- lithium
-- valproate
-- functioning
-- disability
-- relapse
-- recurrence
+- depressive episode
+- manic episode
+- affective instability
+- circadian
+- sleep
+- cognition
+- executive
+- suicid
+- cortical thickness
+- gray matter volume
+- functional connectivity
+- neuroimaging
+- MRI
 - longitudinal
-- cohort
 
 ## Prioritize
 
 <!-- What should push a paper's score up. -->
-- human bipolar I/II samples
-- objective sleep/circadian measures (actigraphy, PSG, PSQI)
-- formal neuropsychological / executive function testing
-- suicidal ideation, intent, or behavior outcomes
-- MRI cortical thickness or functional connectivity data
-- longitudinal or euthymic-state assessment
+- bipolar disorder samples
+- sleep or circadian measures
+- executive function and inhibition tasks
+- suicidality phenotypes
+- structural or functional MRI
+- cortical thickness analyses
+- longitudinal designs
 
 ## Deprioritize
 
 <!-- What should push a paper's score down. -->
-- animal-only or in vitro studies
-- unipolar depression only, no bipolar subgroup
-- single case reports
-- genetics-only studies without sleep, cognition, suicide, or imaging phenotypes
+- unipolar depression only samples
+- animal models only
+- case reports
+- no sleep, cognition, suicidality, or neuroimaging measures
 
 ## PubMed searches
 
@@ -110,6 +113,9 @@ Maximum items: 15
 - Bipolar Cognition and Executive Function | ("Bipolar Disorder"[MeSH Terms] OR "bipolar disorder"[tiab]) AND ("Executive Function"[MeSH Terms] OR cognition[tiab] OR "cognitive dysfunction"[tiab] OR neuropsychological[tiab] OR "response inhibition"[tiab] OR "working memory"[tiab] OR "processing speed"[tiab])
 - Bipolar Suicidality | ("Bipolar Disorder"[MeSH Terms] OR "bipolar disorder"[tiab]) AND ("Suicidal Ideation"[MeSH Terms] OR "Suicide"[MeSH Terms] OR suicide[tiab] OR suicidal[tiab] OR suicidality[tiab] OR "suicide attempt"[tiab])
 - Bipolar Cortical Thickness and Neuroimaging | ("Bipolar Disorder"[MeSH Terms] OR "bipolar disorder"[tiab]) AND ("cortical thickness"[tiab] OR neuroimaging[tiab] OR "magnetic resonance imaging"[tiab] OR MRI[tiab] OR fMRI[tiab] OR "gray matter"[tiab] OR "white matter"[tiab] OR "functional connectivity"[tiab])
+- Bipolar Sleep Circadian | ("Bipolar Disorder"[MeSH Terms] OR "bipolar disorder"[tiab]) AND ("Sleep Wake Disorders"[MeSH Terms] OR insomnia[tiab] OR circadian[tiab] OR actigraphy[tiab] OR "sleep disturbance"[tiab])
+- Bipolar Cognition Executive Function | ("Bipolar Disorder"[MeSH Terms] OR "bipolar disorder"[tiab]) AND ("Executive Function"[MeSH Terms] OR "executive function"[tiab] OR inhibition[tiab] OR "cognitive dysfunction"[tiab] OR neurocognition[tiab])
+- Bipolar Cortical Thickness Neuroimaging | ("Bipolar Disorder"[MeSH Terms] OR "bipolar disorder"[tiab]) AND ("cortical thickness"[tiab] OR "gray matter"[tiab] OR "functional connectivity"[tiab] OR neuroimaging[tiab])
 
 ## Feeds
 
@@ -120,6 +126,7 @@ Maximum items: 15
 - The Lancet Psychiatry | https://rss.sciencedirect.com/publication/science/22150366
 - Biological Psychiatry: Cognitive Neuroscience and Neuroimaging | https://rss.sciencedirect.com/publication/science/24519022
 - medRxiv Psychiatry and Clinical Psychology | http://connect.medrxiv.org/medrxiv_xml.php?subject=psychiatry_and_clinical_psychology
+- Molecular Psychiatry | https://www.nature.com/mp.rss
 
 ## Options
 
