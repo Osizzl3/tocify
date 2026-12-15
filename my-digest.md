@@ -12,24 +12,22 @@ Anything between these arrow marks is a note to you. It is ignored and never sho
 -->
 
 ## Research description
-
 <!--
 Write 3 to 5 sentences: what you study, in whom, with what methods, and what kinds of
 papers you most want to see. Plain language is fine. For example:
 
-  I study how sleep and daily stress relate to mood in adolescents with depression,
-  using smartphone surveys several times a day and wearable sleep tracking. I am most
-  interested in longitudinal and intervention studies, and in statistical methods for
-  intensive repeated measures. I care less about adult samples and imaging-only work.
+My research interests primarily revolve around the relationship between sleep quality, cognitive inhibition, and executive functioning in individuals with mood disorders, particularly bipolar disorder. I am also interested in how structural and functional differences in the brain contribute to cognitive dysfunction and the manifestation of psychiatric symptoms. Additionally, I am interested in suicidality and suicidal thoughts and behaviors (STBs), particularly among adolescent and adult clinical populations. Methodologically, I am interested in structural MRI, functional magnetic resonance imaging (fMRI), ecological momentary assessment (EMA), actigraphy, and neuropsychological assessments. I would like to routinely engage with empirical studies, systematic reviews, and meta-analyses that explore the cognitive, behavioral, and neurobiological mechanisms underlying psychiatric disorders.
 
 Delete the line below and write yours in its place.
 -->
-Replace this paragraph with 3 to 5 sentences describing your research.
-
+Mood disorder research, specifically on Bipolar Disorder. Research surrounds sleep disturbances, cognitive dysfunction (inhibition, executive functioning, etc.), suicidality, and structural + functional brain measures and cortical thickness. 
 ## Journals
-
 <!--
 Your highest-priority journals, one per line. Full names are fine. Spelling matters:
 each one is looked up in PubMed. Delete the example line below.
 -->
-- Replace with a journal name
+Journal of Affective Disorders 
+Bipolar Disorders  
+Biological Psychiatry
+Journal of Psychiatric Research 
+Psychological Medicine  
