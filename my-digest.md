@@ -26,8 +26,4 @@ Mood disorder research, specifically on Bipolar Disorder. Research surrounds sle
 Your highest-priority journals, one per line. Full names are fine. Spelling matters:
 each one is looked up in PubMed. Delete the example line below.
 -->
-Journal of Affective Disorders 
-Bipolar Disorders  
-Biological Psychiatry
-Journal of Psychiatric Research 
-Psychological Medicine  
+Journal of Affective Disorders, Bipolar Disorders, Biological Psychiatry, Journal of Psychiatric Research, and Psychological Medicine  
